@@ -1,0 +1,19 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /login/
+Disallow: /profile/
+Disallow: /search/
+Disallow: /*?sessionid=
+Disallow: /*?sort=
+Disallow: /*?filter=
+
+Allow: /
+Allow: /mechanics/
+Allow: /thermodynamics/
+Allow: /electricity/
+Allow: /optics/
+Allow: /atomic-physics/
+Allow: /about-us/
+Allow: /contacts/
+
+Sitemap: https://Mptacort.github.io/physics/sitemap.xml
