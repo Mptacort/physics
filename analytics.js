@@ -1,4 +1,4 @@
-const googleID = "";
+const googleID = "G-7538H2JJRL";
 const metrikaID = "";
 function loadTag(url) {
  const tag = document.createElement("script");
