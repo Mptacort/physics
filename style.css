@@ -22,3 +22,12 @@ summary{cursor:pointer;color:#08685a;font-weight:bold}
 details p{margin-bottom:0}
 footer{border:0;border-top:1px solid #ccd3cb;margin-top:55px}
 @media(max-width:800px){.topics{grid-template-columns:1fr}header{flex-direction:column;gap:12px}nav{gap:18px}article{max-width:480px}h1{margin-top:32px}footer{font-size:13px}}
+.topics{display:flex;flex-wrap:wrap;justify-content:center}
+article{width:calc((100% - 40px)/3)}
+details{padding:10px 0;border-top:1px solid #d6ddd5;font-size:16px}
+h3{margin-bottom:14px}
+article div{padding:18px 20px 10px}
+.formula{display:block;color:#154d43;font:bold 20px Georgia;margin:14px 0}
+details p{margin:8px 0}
+@media(max-width:980px){article{width:calc(50% - 10px)}}
+@media(max-width:680px){article{width:100%}}
